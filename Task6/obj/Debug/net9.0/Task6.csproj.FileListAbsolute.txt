@@ -1,0 +1,14 @@
+C:\Users\alanr\OneDrive\Workshop4\Task6\bin\Debug\net9.0\Task6.exe
+C:\Users\alanr\OneDrive\Workshop4\Task6\bin\Debug\net9.0\Task6.deps.json
+C:\Users\alanr\OneDrive\Workshop4\Task6\bin\Debug\net9.0\Task6.runtimeconfig.json
+C:\Users\alanr\OneDrive\Workshop4\Task6\bin\Debug\net9.0\Task6.dll
+C:\Users\alanr\OneDrive\Workshop4\Task6\bin\Debug\net9.0\Task6.pdb
+C:\Users\alanr\OneDrive\Workshop4\Task6\obj\Debug\net9.0\Task6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alanr\OneDrive\Workshop4\Task6\obj\Debug\net9.0\Task6.AssemblyInfoInputs.cache
+C:\Users\alanr\OneDrive\Workshop4\Task6\obj\Debug\net9.0\Task6.AssemblyInfo.cs
+C:\Users\alanr\OneDrive\Workshop4\Task6\obj\Debug\net9.0\Task6.csproj.CoreCompileInputs.cache
+C:\Users\alanr\OneDrive\Workshop4\Task6\obj\Debug\net9.0\Task6.dll
+C:\Users\alanr\OneDrive\Workshop4\Task6\obj\Debug\net9.0\refint\Task6.dll
+C:\Users\alanr\OneDrive\Workshop4\Task6\obj\Debug\net9.0\Task6.pdb
+C:\Users\alanr\OneDrive\Workshop4\Task6\obj\Debug\net9.0\Task6.genruntimeconfig.cache
+C:\Users\alanr\OneDrive\Workshop4\Task6\obj\Debug\net9.0\ref\Task6.dll
